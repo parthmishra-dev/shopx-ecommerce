@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>ShopX</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+<%- include('partials/navbar') %>
+
+<div class="container">
+  <% products.forEach(product => { %>
+
+    <div class="card">
+      <img src="<%= product.image %>" alt="">
+
+      <div class="card-body">
+        <div class="card-title"><%= product.name %></div>
+        <div class="price">₹<%= product.price %></div>
+
+        <a href="/product/<%= product.id %>" class="btn view-btn">View</a>
+
+        <!-- ✅ FIXED BUTTON -->
+        <button onclick='addToCart(<%- JSON.stringify(product) %>, this)' class="btn">
+          Add to Cart
+        </button>
+      </div>
+    </div>
+
+  <% }) %>
+</div>
+
+<%- include('partials/footer') %>
+
+<script src="/js/main.js"></script>
+</body>
+</html>

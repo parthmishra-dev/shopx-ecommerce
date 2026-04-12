@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title><%= product.name %></title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+<%- include('partials/navbar') %>
+
+<div class="product-container">
+
+  <!-- LEFT IMAGE -->
+  <div class="product-image">
+    <img src="<%= product.image %>" alt="">
+  </div>
+
+  <!-- RIGHT DETAILS -->
+  <div class="product-info">
+    <h1><%= product.name %></h1>
+
+    <p class="price">₹<%= product.price %></p>
+
+    <p class="desc">
+      High quality product. Best in class. Designed for performance and style.
+    </p>
+
+    <div class="product-actions">
+      <button onclick='addToCart(<%- JSON.stringify(product) %>, this)' class="btn">
+        Add to Cart
+      </button>
+    </div>
+
+    <!-- EXTRA DETAILS -->
+    <div class="extra-info">
+      <p>✔ Free Delivery</p>
+      <p>✔ 7 Days Replacement</p>
+      <p>✔ 1 Year Warranty</p>
+    </div>
+  </div>
+
+</div>
+
+<%- include('partials/footer') %>
+
+<script src="/js/main.js"></script>
+</body>
+</html>
