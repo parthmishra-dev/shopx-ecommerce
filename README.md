@@ -1,51 +1,45 @@
-# 🛍️ ShopX E-commerce Website
+# ShopX E-commerce Website
 
-A modern purple-themed e-commerce website built using Node.js, Express, EJS, and CSS.
+![ShopX home page](screenshots-home.png)
 
----
+A modern purple-themed e-commerce website built using Node.js, Express, EJS and CSS.
 
-## 🚀 Features
+**Live demo:** https://shopx-ecommerce-lac.vercel.app
 
-- 🛒 Add to Cart functionality
-- 🔍 Search products
-- 👤 Login system (localStorage)
-- 💜 Modern UI with animations
-- 📱 Responsive design
+## Features
 
----
+- Add-to-cart functionality
+- Product search
+- Login flow (see limitation below)
+- Modern UI with animations
+- Responsive design
 
-## 🧑‍💻 Tech Stack
+## Known limitation — demo login
+
+The login is a front-end demo only: credentials are kept in the browser's `localStorage`, there is no server-side authentication, no shared demo account and no real user database. Do not enter a real password. A production version would need server-side auth (e.g. hashed passwords + sessions/JWT) and a database.
+
+## Tech Stack
 
 - Node.js
-- Express.js
+- Express
 - EJS
 - CSS
 
----
-
-## 📸 Screenshots
-
-### Home
-
-![ShopX home page](Screenshots/home.png)
+## Screenshots
 
 ### Product
 
-![ShopX product page](Screenshots/product.png)
+![ShopX product page](screenshots-product.png)
 
-### Cart
-
-![ShopX cart page](Screenshots/cart.png)
-
-### Login
-
-![ShopX login page](Screenshots/login.png)
-
----
-
-## ⚙️ Run Locally
+## Running locally
 
 ```bash
+git clone https://github.com/parthmishra-dev/shopx-ecommerce.git
+cd shopx-ecommerce
 npm install
 node app.js
 ```
+
+## Author
+
+Parth Mishra — https://github.com/parthmishra-dev
